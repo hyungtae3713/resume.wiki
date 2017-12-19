@@ -25,6 +25,8 @@ angular기반의 웹 서비스를 빌드할 때, 설정된 locale에 따라 언�
 
 locale을 ko-kr로 설정
 
+>Note: ##_OOO_OOO_## 패턴이 어떻게 변환되는지 주목해주세요
+
 ### 모듈 적용 전
 example/some-directive.html
 ```html
