@@ -4,4 +4,4 @@
 
 * [i18n을 위한 언어변환 Grunt Task 개발](https://github.com/hyungtae3713/resume/wiki/i18n%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%96%B8%EC%96%B4%EB%B3%80%ED%99%98-Grunt-Task-%EA%B0%9C%EB%B0%9C)
 
-* [이벤트 당첨 자동화를 위한 크롤러 및 크롤러 서버 개발](https://github.com/hyungtae3713/resume/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%8B%B9%EC%B2%A8-%EC%9E%90%EB%8F%99%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%81%AC%EB%A1%A4%EB%9F%AC-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EC%84%9C%EB%B2%84-%EA%B0%9C%EB%B0%9C)
+* [이벤트 당첨 자동화를 위한 크롤러 및 크롤러 서버 개발](https://github.com/hyungtae3713/resume/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%8B%B9%EC%B2%A8-%EC%9E%90%EB%8F%99%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EB%B0%8F-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EC%84%9C%EB%B2%84-%EA%B0%9C%EB%B0%9C)
