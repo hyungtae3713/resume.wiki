@@ -3,22 +3,30 @@ angular기반의 웹 서비스를 빌드할 때, 설정된 locale에 따라 언�
 
 > NOTE: 상용서비스에서 코드 추적을 위해 sourcemap파일도 생성할 수 있게 개발됨
 
+
 * ## 기간
   * 2016/04 ~ 2016/04
+
 
 * ## 개발인원
   * 1명
 
+
 * ## 역할
   * 전체 프로세스 설계/구현
+
 
 * ## 개발스택
   * javascript
   * grunt
 
+
 * ## 예시
 
+locale을 ko-kr로 설정
+
 ### 모듈 적용 전
+example/some-directive.html
 ```html
 ...
 <div class="ts-minor tc-light m-t-2 clearfix">
@@ -36,13 +44,14 @@ angular기반의 웹 서비스를 빌드할 때, 설정된 locale에 따라 언�
     </span>
 </div>
 ```
+example/some-directive.js
 ```javascript
-npApplication.directive('npCommentItem', function(...) {
+npApplication.directive('someDirectiveItem', function(...) {
 
     var component = {
         restrict: 'A',
         scope: { ... },
-        templateUrl: '/directives/components/comment-item.html',
+        templateUrl: '/example/some-directive-item.html',
         link: {}
     };
 
@@ -68,6 +77,7 @@ npApplication.directive('npCommentItem', function(...) {
 
 
 ### 모듈 적용 후
+example/some-directive.ko-kr.html
 ```html
 ...
 <div class="ts-minor tc-light m-t-2 clearfix">
@@ -85,13 +95,14 @@ npApplication.directive('npCommentItem', function(...) {
     </span>
 </div>
 ```
+example/some-directive-item.ko-kr.js
 ```javascript
-npApplication.directive('npCommentItem', function(...) {
+npApplication.directive('someDirectiveItem', function(...) {
 
     var component = {
         restrict: 'A',
         scope: { ... },
-        templateUrl: '/directives/components/comment-item.html',
+        templateUrl: '/example/some-directive-item.html',
         link: {}
     };
 
