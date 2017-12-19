@@ -1,6 +1,6 @@
 ### 프로젝트
 
-* [파우더룸 뷰티 커뮤니티 서비스 개발](https://github.com/hyungtae3713/resume/wiki/%ED%8C%8C%EC%9A%B0%EB%8D%94%EB%A3%B8-%EB%B7%B0%ED%8B%B0-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C)
+* [파우더룸 뷰티커뮤니티 서비스 개발](https://github.com/hyungtae3713/resume/wiki/%ED%8C%8C%EC%9A%B0%EB%8D%94%EB%A3%B8-%EB%B7%B0%ED%8B%B0-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C)
 
 * [i18n을 위한 언어변환 Grunt Task 개발](https://github.com/hyungtae3713/resume/wiki/i18n%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%96%B8%EC%96%B4%EB%B3%80%ED%99%98-Grunt-Task-%EA%B0%9C%EB%B0%9C)
 
