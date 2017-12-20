@@ -18,6 +18,7 @@ angular기반의 웹 서비스를 빌드할 때, 설정된 locale에 따라 언�
 
 * ## 개발스택
   * javascript
+  * node
   * grunt
 
 
