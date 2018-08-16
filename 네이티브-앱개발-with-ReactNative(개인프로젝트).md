@@ -23,4 +23,4 @@
   * expo (detached)
   * mobX
   * Firebase(Cloud store, Authentication, Crashlytics)
-  * Fabric
+  * Fabric, Sentry
