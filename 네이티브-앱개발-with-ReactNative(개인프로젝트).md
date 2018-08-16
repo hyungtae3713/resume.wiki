@@ -19,7 +19,7 @@
 * ## 개발스택
   * typescript
   * react, react-native
-  * expo
+  * expo (detached)
   * mobX
   * Firebase(Cloud store, Authentication, Crashlytics)
   * Fabric
